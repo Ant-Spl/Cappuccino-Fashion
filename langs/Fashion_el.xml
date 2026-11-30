@@ -236,6 +236,7 @@
 		<text id="cloth_omelettedressfemale" name="Omelette Diva Dress" />
 		<text id="cloth_dancingchefdress" name="Dancing Chef Dress" />
 		<text id="cloth_dancingchefsweater" name="Dancing Chef Sweater" />
+		<text id="cloth_mjholidaydress" name="MJ's Holiday Dress" />
 	</cloth>
 	<commons>
 		<text id="achievement_rang" name="Θέση {0}/{1}" />
@@ -282,6 +283,22 @@
 		<text id="coop_title_12" name="IT'S GETTING COLD!" />
 		<text id="coop_title_13" name="Blue Crush Collection!" />
 		<text id="coop_title_14" name="The Executive Atelier!" />
+		<text id="coop_title_15" name="Omelettes... all over again?" />
+		<text id="coop_desc_15" name="Not here too..." />
+		<text id="coop_title_16" name="Suit up" />
+		<text id="coop_desc_16" name="Today's an important day. Don't mess it up..." />
+		<text id="coop_title_17" name="What time is it?" />
+		<text id="coop_desc_17" name="Tick-tock" />
+		<text id="coop_title_18" name="Denim Takeover" />
+		<text id="coop_desc_18" name="Denim never goes out of style!" />
+		<text id="coop_title_19" name="The Cozy Club" />
+		<text id="coop_desc_19" name="Comfort IS the dress code." />
+		<text id="coop_title_20" name="The Power Players" />
+		<text id="coop_desc_20" name="Boss moves require boss outfits" />
+		<text id="coop_title_21" name="Day at the beach" />
+		<text id="coop_desc_21" name="It's time to tan!" />
+		<text id="coop_title_22" name="Ladies' shoemaker" />
+		<text id="coop_desc_22" name="Every great outfit deserves the perfect pair of shoes!" />
 	</coopmission>
 	<coop_msg>
 		<text id="coop_msg_0" name="{0} ξεκίνησε αυτό τον Συνεταιρισμό." />
