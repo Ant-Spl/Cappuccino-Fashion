@@ -231,6 +231,7 @@
 		<text id="cloth_dancingchefsweater" name="Suéter da Chef Dançarina" />
 		<text id="cloth_mjblueskirtfemale" name="Saia Azul MJ" />
 		<text id="cloth_goldenwatch" name="Relógio Monchlex" />
+		<text id="cloth_mjholidaydress" name="Vestido Festivo MJ" />
 	</cloth>
 	<commons>
 		<text id="achievement_rang" name="Posição {0}/{1}" />
@@ -277,6 +278,22 @@
 		<text id="coop_title_12" name="ESTÁ FICANDO FRIO!" />
 		<text id="coop_title_13" name="Coleção Crush Azul!" />
 		<text id="coop_title_14" name="Ateliê Executivo!" />
+		<text id="coop_title_15" name="Omeletes... tudo outra vez?" />
+		<text id="coop_desc_15" name="Aqui também não..." />
+		<text id="coop_title_16" name="Vista-se a rigor" />
+		<text id="coop_desc_16" name="Hoje é um dia importante. Não estrague tudo..." />
+		<text id="coop_title_17" name="Que horas são?" />
+		<text id="coop_desc_17" name="Tique-taque" />
+		<text id="coop_title_18" name="Invasão Jeans" />
+		<text id="coop_desc_18" name="Jeans nunca sai de moda!" />
+		<text id="coop_title_19" name="O Clube do Aconchego" />
+		<text id="coop_desc_19" name="Conforto É o traje obrigatório." />
+		<text id="coop_title_20" name="Os Poderosos" />
+		<text id="coop_desc_20" name="Grandes jogadas exigem grandes looks." />
+		<text id="coop_title_21" name="Dia na praia" />
+		<text id="coop_desc_21" name="Hora de pegar um bronze!" />
+		<text id="coop_title_22" name="Sapatos para Elas" />
+		<text id="coop_desc_22" name="Todo grande visual merece o par de sapatos perfeito!" />
 	</coopmission>
 	<coop_msg>
 		<text id="coop_msg_0" name="{0} iniciou essa cooperação." />

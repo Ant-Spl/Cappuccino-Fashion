@@ -103,6 +103,16 @@
 <wod id="332" n="Basic" g="Counter" t="Springyellowthree" walkable="0" rotatetype="2" collisionSizeX="1" collisionSizeY="1" cash="10000" gold="0" friends="0" goldNoFriends="0" releaseDate="1306497969" world="0" xp="0" level="0" putslots="3" hangslots="0" />
 <wod id="333" n="Basic" g="Counter" t="Springyellowfour" walkable="0" rotatetype="2" collisionSizeX="1" collisionSizeY="1" cash="0" gold="8" friends="0" goldNoFriends="0" releaseDate="1306497969" world="0" xp="0" level="0" putslots="3" hangslots="1" />
 <wod id="334" n="Basic" g="Counter" t="Springyellowhang" walkable="0" rotatetype="2" collisionSizeX="1" collisionSizeY="1" cash="0" gold="5" friends="0" goldNoFriends="0" releaseDate="1306497969" world="0" xp="0" level="0" putslots="0" hangslots="2" />
+<wod id="335" n="Basic" g="Counter" t="Springburgundyone" walkable="0" rotatetype="2" collisionSizeX="1" collisionSizeY="1" cash="8000" gold="0" friends="0" goldNoFriends="0" releaseDate="1795921200" world="0" xp="0" level="0" putslots="1" hangslots="0" />
+<wod id="336" n="Basic" g="Counter" t="Springburgundytwo" walkable="0" rotatetype="2" collisionSizeX="1" collisionSizeY="1" cash="9000" gold="0" friends="0" goldNoFriends="0" releaseDate="1795921200" world="0" xp="0" level="0" putslots="2" hangslots="0" />
+<wod id="337" n="Basic" g="Counter" t="Springburgundythree" walkable="0" rotatetype="2" collisionSizeX="1" collisionSizeY="1" cash="10000" gold="0" friends="0" goldNoFriends="0" releaseDate="1795921200" world="0" xp="0" level="0" putslots="3" hangslots="0" />
+<wod id="338" n="Basic" g="Counter" t="Springburgundyfour" walkable="0" rotatetype="2" collisionSizeX="1" collisionSizeY="1" cash="0" gold="8" friends="0" goldNoFriends="0" releaseDate="1795921200" world="0" xp="0" level="0" putslots="3" hangslots="1" />
+<wod id="339" n="Basic" g="Counter" t="Springburgundyhang" walkable="0" rotatetype="2" collisionSizeX="1" collisionSizeY="1" cash="0" gold="5" friends="0" goldNoFriends="0" releaseDate="1795921200" world="0" xp="0" level="0" putslots="0" hangslots="2" />
+<wod id="340" n="Basic" g="Counter" t="Springlavenderone" walkable="0" rotatetype="2" collisionSizeX="1" collisionSizeY="1" cash="8000" gold="0" friends="0" goldNoFriends="0" releaseDate="1795921200" world="0" xp="0" level="0" putslots="1" hangslots="0" />
+<wod id="341" n="Basic" g="Counter" t="Springlavendertwo" walkable="0" rotatetype="2" collisionSizeX="1" collisionSizeY="1" cash="9000" gold="0" friends="0" goldNoFriends="0" releaseDate="1795921200" world="0" xp="0" level="0" putslots="2" hangslots="0" />
+<wod id="342" n="Basic" g="Counter" t="Springlavenderthree" walkable="0" rotatetype="2" collisionSizeX="1" collisionSizeY="1" cash="10000" gold="0" friends="0" goldNoFriends="0" releaseDate="1795921200" world="0" xp="0" level="0" putslots="3" hangslots="0" />
+<wod id="343" n="Basic" g="Counter" t="Springlavenderfour" walkable="0" rotatetype="2" collisionSizeX="1" collisionSizeY="1" cash="0" gold="8" friends="0" goldNoFriends="0" releaseDate="1795921200" world="0" xp="0" level="0" putslots="3" hangslots="1" />
+<wod id="344" n="Basic" g="Counter" t="Springlavenderhang" walkable="0" rotatetype="2" collisionSizeX="1" collisionSizeY="1" cash="0" gold="5" friends="0" goldNoFriends="0" releaseDate="1795921200" world="0" xp="0" level="0" putslots="0" hangslots="2" />
 <wod id="400" n="Basic" g="Booster" t="Cloth" cash="0" gold="1" friends="0" goldNoFriends="0" releaseDate="0" world="0" xp="0" level="0" boosterType="1" />
 <wod id="401" n="Basic" g="Booster" t="Shoes" cash="0" gold="1" friends="0" goldNoFriends="0" releaseDate="0" world="0" xp="0" level="2" boosterType="2" />
 <wod id="402" n="Basic" g="Booster" t="Accessoire" cash="0" gold="1" friends="0" goldNoFriends="0" releaseDate="0" world="0" xp="0" level="1" boosterType="3" />
@@ -135,6 +145,13 @@
 <wod id="539" n="Basic" g="Deco" t="Springlampred2" walkable="0" rotatetype="2" collisionSizeX="1" collisionSizeY="1" cash="0" gold="5" friends="0" goldNoFriends="0" releaseDate="1306497969" world="0" xp="0" level="0" />
 <wod id="540" n="Basic" g="Deco" t="Springlampyellow1" walkable="0" rotatetype="2" collisionSizeX="1" collisionSizeY="1" cash="8000" gold="0" friends="0" goldNoFriends="0" releaseDate="1306497969" world="0" xp="0" level="0" />
 <wod id="541" n="Basic" g="Deco" t="Springlampyellow2" walkable="0" rotatetype="2" collisionSizeX="1" collisionSizeY="1" cash="0" gold="5" friends="0" goldNoFriends="0" releaseDate="1306497969" world="0" xp="0" level="0" />
+<wod id="542" n="Basic" g="Deco" t="Springlampburgundy1" walkable="0" rotatetype="2" collisionSizeX="1" collisionSizeY="1" cash="8000" gold="0" friends="0" goldNoFriends="0" releaseDate="1795921200" world="0" xp="0" level="0" />
+<wod id="543" n="Basic" g="Deco" t="Springlampburgundy2" walkable="0" rotatetype="2" collisionSizeX="1" collisionSizeY="1" cash="0" gold="5" friends="0" goldNoFriends="0" releaseDate="1795921200" world="0" xp="0" level="0" />
+<wod id="544" n="Basic" g="Deco" t="Springlamplavender1" walkable="0" rotatetype="2" collisionSizeX="1" collisionSizeY="1" cash="8000" gold="0" friends="0" goldNoFriends="0" releaseDate="1795921200" world="0" xp="0" level="0" />
+<wod id="545" n="Basic" g="Deco" t="Springlamplavender2" walkable="0" rotatetype="2" collisionSizeX="1" collisionSizeY="1" cash="0" gold="5" friends="0" goldNoFriends="0" releaseDate="1795921200" world="0" xp="0" level="0" />
+<wod id="546" n="Basic" g="Deco" t="FountainBronze" walkable="0" rotatetype="2" collisionSizeX="1" collisionSizeY="1" cash="99999" gold="0" friends="0" goldNoFriends="0" releaseDate="1795921200" world="0" xp="0" level="0" />
+<wod id="547" n="Basic" g="Deco" t="FountainSilver" walkable="0" rotatetype="2" collisionSizeX="1" collisionSizeY="1" cash="999999" gold="0" friends="0" goldNoFriends="0" releaseDate="1795921200" world="0" xp="0" level="0" />
+<wod id="548" n="Basic" g="Deco" t="FountainGold" walkable="0" rotatetype="2" collisionSizeX="1" collisionSizeY="1" cash="9999999" gold="0" friends="0" goldNoFriends="0" releaseDate="1795921200" world="0" xp="0" level="0" />
 <wod id="611" n="Basic" g="Changingroom" t="Basicred" walkable="0" rotatetype="3" collisionSizeX="2" collisionSizeY="1" cash="2000" gold="0" friends="0" goldNoFriends="0" releaseDate="1282748184" world="0" xp="0" level="0" />
 <wod id="612" n="Basic" g="Changingroom" t="Woodlight" walkable="0" rotatetype="3" collisionSizeX="2" collisionSizeY="1" cash="0" gold="2" friends="0" goldNoFriends="0" releaseDate="1298898978" world="0" xp="0" level="0" />
 <wod id="613" n="Basic" g="Changingroom" t="Woodmedium" walkable="0" rotatetype="3" collisionSizeX="2" collisionSizeY="1" cash="3000" gold="0" friends="0" goldNoFriends="0" releaseDate="1298898978" world="0" xp="0" level="0" />
@@ -144,6 +161,8 @@
 <wod id="617" n="Basic" g="Changingroom" t="Springgreen" walkable="0" rotatetype="3" collisionSizeX="2" collisionSizeY="1" cash="10000" gold="0" friends="0" goldNoFriends="0" releaseDate="1304589649" world="0" xp="0" level="0" />
 <wod id="618" n="Basic" g="Changingroom" t="Springred" walkable="0" rotatetype="3" collisionSizeX="2" collisionSizeY="1" cash="10000" gold="0" friends="0" goldNoFriends="0" releaseDate="1306497969" world="0" xp="0" level="0" />
 <wod id="619" n="Basic" g="Changingroom" t="Springyellow" walkable="0" rotatetype="3" collisionSizeX="2" collisionSizeY="1" cash="10000" gold="0" friends="0" goldNoFriends="0" releaseDate="1306497969" world="0" xp="0" level="0" />
+<wod id="620" n="Basic" g="Changingroom" t="Springburgundy" walkable="0" rotatetype="3" collisionSizeX="2" collisionSizeY="1" cash="10000" gold="0" friends="0" goldNoFriends="0" releaseDate="1795921200" world="0" xp="0" level="0" />
+<wod id="621" n="Basic" g="Changingroom" t="Springlavender" walkable="0" rotatetype="3" collisionSizeX="2" collisionSizeY="1" cash="10000" gold="0" friends="0" goldNoFriends="0" releaseDate="1795921200" world="0" xp="0" level="0" />
 <wod id="700" n="Head" g="Mannequin" t="Basicfemale" walkable="0" rotatetype="2" collisionSizeX="1" collisionSizeY="1" cash="5000" gold="0" friends="0" goldNoFriends="0" releaseDate="0" world="0" xp="0" level="0" gender="1" slots="5" />
 <wod id="701" n="Head" g="Mannequin" t="Basicmale" walkable="0" rotatetype="2" collisionSizeX="1" collisionSizeY="1" cash="5000" gold="0" friends="0" goldNoFriends="0" releaseDate="0" world="0" xp="0" level="0" gender="2" slots="5" />
 <wod id="702" n="Torso" g="Mannequin" t="Basicfemale" walkable="0" rotatetype="2" collisionSizeX="1" collisionSizeY="1" cash="2000" gold="0" friends="0" goldNoFriends="0" releaseDate="0" world="0" xp="0" level="0" gender="1" slots="4" />
@@ -162,6 +181,8 @@
 <wod id="807" n="Basic" g="Cashdesk" t="Springgreen" walkable="0" rotatetype="3" collisionSizeX="3" collisionSizeY="1" cash="10000" gold="0" friends="0" goldNoFriends="0" releaseDate="1304589649" world="0" xp="0" level="0" />
 <wod id="808" n="Basic" g="Cashdesk" t="Springred" walkable="0" rotatetype="3" collisionSizeX="3" collisionSizeY="1" cash="10000" gold="0" friends="0" goldNoFriends="0" releaseDate="1306497969" world="0" xp="0" level="0" />
 <wod id="809" n="Basic" g="Cashdesk" t="Springyellow" walkable="0" rotatetype="3" collisionSizeX="3" collisionSizeY="1" cash="10000" gold="0" friends="0" goldNoFriends="0" releaseDate="1306497969" world="0" xp="0" level="0" />
+<wod id="810" n="Basic" g="Cashdesk" t="Springburgundy" walkable="0" rotatetype="3" collisionSizeX="3" collisionSizeY="1" cash="10000" gold="0" friends="0" goldNoFriends="0" releaseDate="1795921200" world="0" xp="0" level="0" />
+<wod id="811" n="Basic" g="Cashdesk" t="Springlavender" walkable="0" rotatetype="3" collisionSizeX="3" collisionSizeY="1" cash="10000" gold="0" friends="0" goldNoFriends="0" releaseDate="1795921200" world="0" xp="0" level="0" />
 <wod id="901" n="Basic" g="Wallobject" t="Windowbasicwhite" cash="250" gold="0" friends="0" goldNoFriends="0" releaseDate="0" world="0" xp="0" level="0" />
 <wod id="902" n="Basic" g="Wallobject" t="Windowbasicblack" cash="500" gold="0" friends="0" goldNoFriends="0" releaseDate="0" world="0" xp="0" level="0" />
 <wod id="903" n="Basic" g="Wallobject" t="Windowwoodlight" cash="2500" gold="0" friends="0" goldNoFriends="0" releaseDate="0" world="0" xp="0" level="0" />
@@ -179,6 +200,12 @@
 <wod id="915" n="Basic" g="Wallobject" t="Springlampyellow1" cash="0" gold="4" friends="0" goldNoFriends="0" releaseDate="1306497969" world="0" xp="0" level="0" />
 <wod id="916" n="Basic" g="Wallobject" t="Springlampyellow2" cash="8000" gold="0" friends="0" goldNoFriends="0" releaseDate="1306497969" world="0" xp="0" level="0" />
 <wod id="917" n="Basic" g="Wallobject" t="Springmirroryellow" cash="0" gold="5" friends="0" goldNoFriends="0" releaseDate="1306497969" world="0" xp="0" level="0" />
+<wod id="918" n="Basic" g="Wallobject" t="Springlampburgundy1" cash="0" gold="4" friends="0" goldNoFriends="0" releaseDate="1795921200" world="0" xp="0" level="0" />
+<wod id="919" n="Basic" g="Wallobject" t="Springlampburgundy2" cash="8000" gold="0" friends="0" goldNoFriends="0" releaseDate="1795921200" world="0" xp="0" level="0" />
+<wod id="920" n="Basic" g="Wallobject" t="Springmirrorburgundy" cash="0" gold="5" friends="0" goldNoFriends="0" releaseDate="1795921200" world="0" xp="0" level="0" />
+<wod id="921" n="Basic" g="Wallobject" t="Springlamplavender1" cash="0" gold="4" friends="0" goldNoFriends="0" releaseDate="1795921200" world="0" xp="0" level="0" />
+<wod id="922" n="Basic" g="Wallobject" t="Springlamplavender2" cash="8000" gold="0" friends="0" goldNoFriends="0" releaseDate="1795921200" world="0" xp="0" level="0" />
+<wod id="923" n="Basic" g="Wallobject" t="Springmirrorlavender" cash="0" gold="5" friends="0" goldNoFriends="0" releaseDate="1795921200" world="0" xp="0" level="0" />
 <wod id="1001" n="Top" g="Avatar" t="Girl" usage="0" colors="2B3463#9A94CC#5069A0#A1395E#37A7CF#DF998A#E86850#CF2C16#2D5771#4D86A8#69992C#71C93A#88C6A7#5FB4B9#3C7485#543B1D#BB5B34#F59A22" parts="1007#1011" gender="1" />
 <wod id="1002" n="Top" g="Avatar" t="Boy" usage="0" colors="2B3463#9A94CC#5069A0#A1395E#37A7CF#DF998A#E86850#CF2C16#2D5771#4D86A8#69992C#71C93A#88C6A7#5FB4B9#3C7485#543B1D#BB5B34#F59A22" parts="1008#1012" gender="2" />
 <wod id="1003" n="Backarm" g="Avatar" t="Girl" usage="0" colors="F4C0A6#F2B187#E89C73#AB6845#CE875C#F3BD90#EEA675#DC9467" parts="" gender="1" />
@@ -309,6 +336,7 @@
 <wod id="1364" n="Basic" g="Clothes" t="Dancingchefdress" cash="300" gold="0" friends="0" goldNoFriends="0" releaseDate="0" world="0" xp="944" level="2" incomePerUnit="2" production="900" duration="540" productSubType="22" productionCostCash="1224" productionCostGold="0" gender="1" />
 <wod id="1365" n="Basic" g="Clothes" t="Dancingchefsweater" cash="300" gold="0" friends="0" goldNoFriends="0" releaseDate="0" world="0" xp="944" level="2" incomePerUnit="2" production="900" duration="540" productSubType="24" productionCostCash="1224" productionCostGold="0" gender="2" />
 <wod id="1366" n="Basic" g="Clothes" t="Rainbownecklacefemale" cash="20000" gold="0" friends="0" goldNoFriends="0" releaseDate="0" world="0" xp="1815" level="20" incomePerUnit="6" production="980" duration="720" productSubType="0" productionCostCash="4000" productionCostGold="0" gender="1" />
+<wod id="1292" n="Basic" g="Clothes" t="Mjholidaydress" cash="25000" gold="2" friends="0" goldNoFriends="0" releaseDate="1795921200" world="0" xp="4200" level="25" incomePerUnit="6" production="2500" duration="1500" productSubType="22" productionCostCash="10200" productionCostGold="0" gender="1" />
 <wod id="1501" n="Static" g="Background" t="Village" />
 <wod id="1502" n="Marketplace" g="Background" t="Normal" />
 <wod id="1601" n="Basic" g="Moving" t="-" />
@@ -370,12 +398,12 @@
 <wod id="2002" n="Basic" g="Achievement" t="Spentchips" achievementID="1" requirement="10000" factor="3.6" />
 <wod id="2003" n="Basic" g="Achievement" t="Spentgold" achievementID="2" requirement="10" factor="2.5" />
 <wod id="2004" n="Basic" g="Achievement" t="Boughtdeco" achievementID="3" requirement="10" factor="2" />
-<wod id="2005" n="Basic" g="Achievement" t="Boughtpatterns" achievementID="8" requirement="4" factor="3" />
+<wod id="2005" n="Basic" g="Achievement" t="Boughtpatterns" achievementID="8" requirement="4" factor="2.066882162258" />
 <wod id="2006" n="Basic" g="Achievement" t="Soldproducts" achievementID="4" requirement="2000" factor="3.6" />
 <wod id="2007" n="Basic" g="Achievement" t="Stolenproducts" achievementID="5" requirement="300" factor="4" />
 <wod id="2008" n="Basic" g="Achievement" t="Mannequindesign" achievementID="6" requirement="5" factor="3.5" />
 <wod id="2009" n="Basic" g="Achievement" t="Soldduringsale" achievementID="7" requirement="800" factor="3.5" />
-<wod id="2010" n="Social" g="Achievement" t="Friendscount" achievementID="24" requirement="1000" factor="5" />
+<wod id="2010" n="Social" g="Achievement" t="Friendscount" achievementID="24" requirement="1" factor="2.659147948473" />
 <wod id="2011" n="Basic" g="Achievement" t="Producedshoes" achievementID="9" requirement="1500" factor="3.5" />
 <wod id="2012" n="Basic" g="Achievement" t="Producedclothes" achievementID="10" requirement="1500" factor="3.5" />
 <wod id="2013" n="Basic" g="Achievement" t="Producedaccessoires" achievementID="11" requirement="1500" factor="3.5" />
@@ -385,16 +413,16 @@
 <wod id="2017" n="Basic" g="Achievement" t="Producedjewlery" achievementID="15" requirement="1000" factor="3.2" />
 <wod id="2018" n="Basic" g="Achievement" t="Producedbags" achievementID="16" requirement="1000" factor="3.2" />
 <wod id="2019" n="Basic" g="Achievement" t="Producedhats" achievementID="17" requirement="1000" factor="3.2" />
-<wod id="2020" n="Basic" g="Achievement" t="Produceddifferentitems" achievementID="18" requirement="5" factor="3" />
-<wod id="2021" n="Basic" g="Achievement" t="Produceddifferentshoes" achievementID="19" requirement="3" factor="3" />
-<wod id="2022" n="Basic" g="Achievement" t="Produceddifferentclothes" achievementID="20" requirement="3" factor="5" />
-<wod id="2023" n="Basic" g="Achievement" t="Produceddifferentaccessoires" achievementID="21" requirement="3" factor="4" />
+<wod id="2020" n="Basic" g="Achievement" t="Produceddifferentitems" achievementID="18" requirement="5" factor="1.980980407291" />
+<wod id="2021" n="Basic" g="Achievement" t="Produceddifferentshoes" achievementID="19" requirement="2" factor="1.456475315122" />
+<wod id="2022" n="Basic" g="Achievement" t="Produceddifferentclothes" achievementID="20" requirement="3" factor="2" />
+<wod id="2023" n="Basic" g="Achievement" t="Produceddifferentaccessoires" achievementID="21" requirement="2" factor="1.778279410039" />
 <wod id="2024" n="Basic" g="Achievement" t="Producedmaleonly" achievementID="22" requirement="2000" factor="3.4" />
 <wod id="2025" n="Basic" g="Achievement" t="Producedfemaleonly" achievementID="23" requirement="2000" factor="3.4" />
 <wod id="2026" n="Basic" g="Achievement" t="FinishedCoops" achievementID="25" requirement="10" factor="10" />
 <wod id="2027" n="Basic" g="Achievement" t="FinishedGoldCoops" achievementID="26" requirement="5" factor="5" />
-<wod id="2028" n="Basic" g="Achievement" t="Masteries" achievementID="27" requirement="6" factor="6" />
-<wod id="2029" n="Basic" g="Achievement" t="Masteriesgold" achievementID="28" requirement="2" factor="2" />
+<wod id="2028" n="Basic" g="Achievement" t="Masteries" achievementID="27" requirement="6" factor="2.490951" />
+<wod id="2029" n="Basic" g="Achievement" t="Masteriesgold" achievementID="28" requirement="2" factor="2.490951" />
 <wod id="2101" n="Basic" g="Coop" t="1" maxMember="5" chips="1167" xp="31" gold="2" duration="2640" clothes="1261+11#1252+15#1262+6#1249+3" minLevel="1" maxLevel="999" />
 <wod id="2102" n="Basic" g="Coop" t="9" maxMember="5" chips="6379" xp="249" gold="4" duration="4080" clothes="1263+14#1204+8#1280+13#1235+12" minLevel="19" maxLevel="999" />
 <wod id="2103" n="Basic" g="Coop" t="10" maxMember="5" chips="17198" xp="612" gold="10" duration="12480" clothes="1247+22#1282+15#1204+22#1256+25" minLevel="22" maxLevel="999" />
@@ -409,6 +437,14 @@
 <wod id="2112" n="Basic" g="Coop" t="12" maxMember="5" chips="13500" xp="480" gold="8" duration="10080" clothes="1250+10#1211+30#1267+22#1244+20#1287+30" minLevel="5" maxLevel="999" />
 <wod id="2113" n="Basic" g="Coop" t="13" maxMember="5" chips="8500" xp="300" gold="6" duration="6480" clothes="1272+25#1237+35#1240+20#1203+20" minLevel="5" maxLevel="999" />
 <wod id="2114" n="Basic" g="Coop" t="14" maxMember="5" chips="19000" xp="680" gold="12" duration="12960" clothes="1260+20#1247+22#1282+10#1202+15#1230+30" minLevel="12" maxLevel="999" />
+<wod id="2115" n="Basic" g="Coop" t="15" maxMember="5" chips="3000" xp="130" gold="5" duration="8640" clothes="1362+500#1363+500" minLevel="1" maxLevel="999" />
+<wod id="2116" n="Basic" g="Coop" t="16" maxMember="5" chips="12500" xp="450" gold="8" duration="10080" clothes="1235+30#1282+15#1291+25" minLevel="18" maxLevel="999" />
+<wod id="2117" n="Basic" g="Coop" t="17" maxMember="5" chips="9000" xp="320" gold="6" duration="7200" clothes="1208+11#1202+22#1291+33" minLevel="9" maxLevel="999" />
+<wod id="2118" n="Basic" g="Coop" t="18" maxMember="5" chips="8500" xp="300" gold="6" duration="7200" clothes="1248+40#1249+15#1244+15#1245+12" minLevel="3" maxLevel="999" />
+<wod id="2119" n="Basic" g="Coop" t="19" maxMember="5" chips="3500" xp="120" gold="3" duration="2880" clothes="1362+50#1264+15#1242+25#1250+8" minLevel="1" maxLevel="999" />
+<wod id="2120" n="Basic" g="Coop" t="20" maxMember="5" chips="12000" xp="450" gold="8" duration="10080" clothes="1247+15#1282+10#1208+30#1260+15#1230+15" minLevel="9" maxLevel="999" />
+<wod id="2121" n="Basic" g="Coop" t="21" maxMember="5" chips="7500" xp="270" gold="5" duration="5760" clothes="1278+20#1255+15#1277+15#1273+10" minLevel="4" maxLevel="999" />
+<wod id="2122" n="Basic" g="Coop" t="22" maxMember="5" chips="6400" xp="230" gold="5" duration="4320" clothes="1283+10#1280+15#1287+15#1288+20" minLevel="16" maxLevel="999" />
 <wod id="2200" n="Basic" g="Advertisement" t="Flyer" runtime="3600" costChips="7500" costGold="0" minLevel="5" ratingBonus="400" sellFactor="1" xpFactor="0" />
 <wod id="2201" n="Basic" g="Advertisement" t="Magazine" runtime="7200" costChips="10000" costGold="1" minLevel="5" ratingBonus="0" sellFactor="2" xpFactor="0" />
 <wod id="2202" n="Basic" g="Advertisement" t="Tv" runtime="10800" costChips="0" costGold="5" minLevel="5" ratingBonus="0" sellFactor="1" xpFactor="1" />
@@ -462,6 +498,8 @@
 <wod id="2249" n="Static" g="Wall" t="Xmasredflakes" cash="2500" gold="0" friends="0" goldNoFriends="0" releaseDate="1783123200" world="0" xp="0" level="8" />
 <wod id="2250" n="Static" g="Wall" t="Xmasredgreen" cash="1000" gold="0" friends="0" goldNoFriends="0" releaseDate="1783123200" world="0" xp="0" level="8" />
 <wod id="2251" n="Static" g="Wall" t="Xmasredred" cash="1500" gold="0" friends="0" goldNoFriends="0" releaseDate="1783123200" world="0" xp="0" level="8" />
+<wod id="132" n="Static" g="Wall" t="Basic23burgundy" cash="3500" gold="0" friends="0" goldNoFriends="0" releaseDate="1795921200" world="0" xp="0" level="0" />
+<wod id="133" n="Static" g="Wall" t="Basic23lavender" cash="3500" gold="0" friends="0" goldNoFriends="0" releaseDate="1795921200" world="0" xp="0" level="0" />
 
 <wod id="2252" n="Static" g="Tile" t="Checkered1" walkable="1" rotatetype="0" collisionSizeX="1" collisionSizeY="1" cash="40" gold="0" friends="0" goldNoFriends="0" releaseDate="1783123200" world="0" xp="0" level="8" />
 <wod id="2253" n="Static" g="Tile" t="Checkered10" walkable="1" rotatetype="0" collisionSizeX="1" collisionSizeY="1" cash="40" gold="0" friends="0" goldNoFriends="0" releaseDate="1783123200" world="0" xp="0" level="8" />
@@ -550,4 +588,6 @@
 <wod id="2336" n="Static" g="Tile" t="Xmasbiscuit" walkable="1" rotatetype="1" collisionSizeX="1" collisionSizeY="1" cash="2000" gold="0" friends="0" goldNoFriends="0" releaseDate="1783123200" world="0" xp="0" level="8" />
 <wod id="2337" n="Static" g="Tile" t="Xmasred" walkable="1" rotatetype="1" collisionSizeX="1" collisionSizeY="1" cash="1500" gold="0" friends="0" goldNoFriends="0" releaseDate="1783123200" world="0" xp="0" level="8" />
 <wod id="2338" n="Static" g="Tile" t="Xmaswood" walkable="1" rotatetype="1" collisionSizeX="1" collisionSizeY="1" cash="1000" gold="0" friends="0" goldNoFriends="0" releaseDate="1783123200" world="0" xp="0" level="8" />
+<wod id="44" n="Static" g="Tile" t="Basic32burgundy" walkable="1" rotatetype="0" collisionSizeX="1" collisionSizeY="1" cash="3000" gold="0" friends="0" goldNoFriends="0" releaseDate="1795921200" world="0" xp="0" level="0" />
+<wod id="45" n="Static" g="Tile" t="Basic32lavender" walkable="1" rotatetype="0" collisionSizeX="1" collisionSizeY="1" cash="3000" gold="0" friends="0" goldNoFriends="0" releaseDate="1795921200" world="0" xp="0" level="0" />
 </wodIds>
