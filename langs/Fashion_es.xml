@@ -236,6 +236,8 @@ Oprime F5 para actualizar la página." />
 		<text id="cloth_dancingchefdress" name="Dancing Chef Dress" />
 		<text id="cloth_dancingchefsweater" name="Dancing Chef Sweater" />
 		<text id="cloth_mjholidaydress" name="MJ's Holiday Dress" />
+		<text id="cloth_festivehat" name="Festive Hat" />
+		<text id="cloth_mjholidaysweater" name="MJ's Holiday Sweater" />
 	</cloth>
 	<commons>
 		<text id="achievement_rang" name="Rango {0}/{1}" />
