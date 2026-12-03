@@ -232,6 +232,8 @@
 		<text id="cloth_mjblueskirtfemale" name="Saia Azul MJ" />
 		<text id="cloth_goldenwatch" name="Relógio Monchlex" />
 		<text id="cloth_mjholidaydress" name="Vestido Festivo MJ" />
+		<text id="cloth_festivehat" name="Gorro Festivo" />
+		<text id="cloth_mjholidaysweater" name="Suéter Festivo MJ" />
 	</cloth>
 	<commons>
 		<text id="achievement_rang" name="Posição {0}/{1}" />
