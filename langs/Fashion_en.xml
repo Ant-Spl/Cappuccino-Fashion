@@ -384,6 +384,7 @@ Bronzetime: {3}"  />
 			<text id="dialogs_coop_extendtime_title" name="More time?"  />
 			<text id="dialogs_coop_maxuser" name="Max. participants: {0}"  />
 			<text id="dialogs_coop_member" name="Co-Op members:"  />
+			<text id="dialogs_coop_owner" name="Co-op owner" />
 			<text id="dialogs_coop_minlevel" name="Max. level for joining Co-Op: {0}"  />
 			<text id="dialogs_coop_minlevel_short" name="Min Level: {0}"  />
 			<text id="dialogs_coop_produce_copy" name="How often would you like to produce {0} for this Co-Op?"  />
