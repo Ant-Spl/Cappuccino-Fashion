@@ -387,6 +387,7 @@ Bronsetid: {3}" />
 		<text id="dialogs_coop_extendtime_title" name="Mer tid?" />
 		<text id="dialogs_coop_maxuser" name="Maks deltakere: {0}" />
 		<text id="dialogs_coop_member" name="Samarbeid medlemmer:" />
+		<text id="dialogs_coop_owner" name="Co-op owner" />
 		<text id="dialogs_coop_minlevel" name="Maks nivå for å entre samarbeid: {0}" />
 		<text id="dialogs_coop_minlevel_short" name="Min. Nivå: {0}" />
 		<text id="dialogs_coop_produce_copy" name="Hvor ofte ønsker du å produsere {0} for dette samarbeidet?" />

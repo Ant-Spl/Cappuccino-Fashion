@@ -378,6 +378,7 @@ Broncetid: {3}" />
 		<text id="dialogs_coop_extendtime_title" name="Mere tid?" />
 		<text id="dialogs_coop_maxuser" name="Maksimalt deltagerantal: {0}" />
 		<text id="dialogs_coop_member" name="Co-Opdeltager:" />
+		<text id="dialogs_coop_owner" name="Co-op owner" />
 		<text id="dialogs_coop_minlevel" name="Mindste deltagerantal: {0}" />
 		<text id="dialogs_coop_minlevel_short" name="Mit level: {0}" />
 		<text id="dialogs_coop_produce_copy" name="Hvor ofte ønsker du at producere {0} til denne Co-Op?" />

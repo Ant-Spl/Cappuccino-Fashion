@@ -379,6 +379,7 @@ Bronzezeit: {3}" />
 		<text id="dialogs_coop_extendtime_title" name="Mehr Zeit?" />
 		<text id="dialogs_coop_maxuser" name="Maximale Teilnehmerzahl: {0}" />
 		<text id="dialogs_coop_member" name="Co-Op Teilnehmer:" />
+		<text id="dialogs_coop_owner" name="Co-op owner" />
 		<text id="dialogs_coop_minlevel" name="Mindest Teilnahmelevel: {0}" />
 		<text id="dialogs_coop_minlevel_short" name="Min Level: {0}" />
 		<text id="dialogs_coop_produce_copy" name="Wie oft möchtest Du {0} für diesen Co-Op produzieren?" />
