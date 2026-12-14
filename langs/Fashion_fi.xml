@@ -382,6 +382,7 @@ Pronssiaika: {3}" />
 		<text id="dialogs_coop_extendtime_title" name="Lisää aikaa?" />
 		<text id="dialogs_coop_maxuser" name="Max. osallistujat: {0}" />
 		<text id="dialogs_coop_member" name="YHTEISTYÖN osanottajat:" />
+		<text id="dialogs_coop_owner" name="Co-op owner" />
 		<text id="dialogs_coop_minlevel" name="Max. taso Yhteistyöhön osallistumiselle: {0}" />
 		<text id="dialogs_coop_minlevel_short" name="Min Taso: {0}" />
 		<text id="dialogs_coop_produce_copy" name="Kuinka usein haluaisit valmistaa {0} tätä Yhteistyötä varten?" />

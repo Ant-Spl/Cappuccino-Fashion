@@ -377,6 +377,7 @@ Bronzový čas: {3}" />
 		<text id="dialogs_coop_extendtime_title" name="Víc času?" />
 		<text id="dialogs_coop_maxuser" name="Maximální počet účastníků: {0}" />
 		<text id="dialogs_coop_member" name="Účastníci spolupráce:" />
+		<text id="dialogs_coop_owner" name="Co-op owner" />
 		<text id="dialogs_coop_minlevel" name="Nejnižší level pro účast: {0}" />
 		<text id="dialogs_coop_minlevel_short" name="Minimální level: {0}" />
 		<text id="dialogs_coop_produce_copy" name="Jak často chceš vyrábět {0} pro tuto spolupráci?" />

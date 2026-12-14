@@ -386,6 +386,7 @@ Bronzen tijd: {3}" />
 		<text id="dialogs_coop_extendtime_title" name="Meer tijd?" />
 		<text id="dialogs_coop_maxuser" name="Max. deelnemers: {0}" />
 		<text id="dialogs_coop_member" name="Voordeelpakket leden:" />
+		<text id="dialogs_coop_owner" name="Co-op owner" />
 		<text id="dialogs_coop_minlevel" name="Max. level voor deelname aan Co-Op: {0}" />
 		<text id="dialogs_coop_minlevel_short" name="Min level: {0}" />
 		<text id="dialogs_coop_produce_copy" name="Hoe vaak wil je {0} produceren voor deze Co-Op?" />

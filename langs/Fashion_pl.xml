@@ -380,6 +380,7 @@ Brązowy Czas: {3}" />
 		<text id="dialogs_coop_extendtime_title" name="Więcej czasu?" />
 		<text id="dialogs_coop_maxuser" name="Max ilość uczestników: {0}" />
 		<text id="dialogs_coop_member" name="Współuczestnicy" />
+		<text id="dialogs_coop_owner" name="Co-op owner" />
 		<text id="dialogs_coop_minlevel" name="Min ilość uczestników: {0}" />
 		<text id="dialogs_coop_minlevel_short" name="Min. poziom: {0}" />
 		<text id="dialogs_coop_produce_copy" name="Jak długo chcesz produkować {0} dla Zadania?" />

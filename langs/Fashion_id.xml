@@ -389,6 +389,7 @@ Waktu Perunggu: {3}" />
 		<text id="dialogs_coop_extendtime_title" name="Lebih banyak waktu?" />
 		<text id="dialogs_coop_maxuser" name="Peserta maks.: {0}" />
 		<text id="dialogs_coop_member" name="Anggota Kerja Sama:" />
+		<text id="dialogs_coop_owner" name="Co-op owner" />
 		<text id="dialogs_coop_minlevel" name="Level maks. untuk bergabung dengan Kerja Sama: {0}" />
 		<text id="dialogs_coop_minlevel_short" name="Level Min: {0}" />
 		<text id="dialogs_coop_produce_copy" name="Seberapa sering kamu ingin memproduksi {0} untuk Kerja Sama ini?" />
