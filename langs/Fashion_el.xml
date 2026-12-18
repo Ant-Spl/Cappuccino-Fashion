@@ -307,7 +307,7 @@
 		<text id="coop_msg_1" name="{0} συμμετέχει στο Συνεταιρισμό." />
 		<text id="coop_msg_2" name="{0} έφυγε από το Συνεταιρισμό" />
 		<text id="coop_msg_3" name="{0} θα ήθελε να παράγει {1} {2} φορές." />
-		<text id="coop_msg_4" name="{0} παράγει {1}." />
+		<text id="coop_msg_4" name="{0} παρήγαγε {2}x {1}." />
 		<text id="coop_msg_5" name="{0} επέκτεινε το Συνεταιρισμό." />
 	</coop_msg>
 	<dialogs>

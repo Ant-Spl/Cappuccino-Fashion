@@ -306,7 +306,7 @@ Oprime F5 para actualizar la página." />
 		<text id="coop_msg_1" name="{0} se ha unido al Co-Op." />
 		<text id="coop_msg_2" name="{0} ha abandonado el Co-Op." />
 		<text id="coop_msg_3" name="{0} quiere fabricar {1} {2} veces." />
-		<text id="coop_msg_4" name="{0} ha fabricado {1}." />
+		<text id="coop_msg_4" name="{0} ha fabricado {2}x {1}." />
 		<text id="coop_msg_5" name="{0} ha extendido el Co-Op." />
 	</coop_msg>
 	<dialogs>

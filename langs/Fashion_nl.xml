@@ -308,7 +308,7 @@ Als je niet genoeg kassières hebt, moeten je klanten langer wachten." />
 		<text id="coop_msg_1" name="{0} heeft zich aangesloten bij de Co-Op." />
 		<text id="coop_msg_2" name="{0} heeft de Co-Op verlaten." />
 		<text id="coop_msg_3" name="{0} wil {1} {2} keer produceren." />
-		<text id="coop_msg_4" name="{0} heeft {1} geproduceerd" />
+		<text id="coop_msg_4" name="{0} heeft {2}x {1} geproduceerd." />
 		<text id="coop_msg_5" name="{0} heeft de Co-Op uitgebreid." />
 	</coop_msg>
 	<dialogs>

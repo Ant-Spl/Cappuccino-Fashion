@@ -310,7 +310,7 @@
 		<text id="coop_msg_1" name="{0} присоединился к этому Co-Op." />
 		<text id="coop_msg_2" name="{0} покинул Co-Op." />
 		<text id="coop_msg_3" name="{0} хочет {1} {2} раза изготовить." />
-		<text id="coop_msg_4" name="{0} изготовил/а {1}." />
+		<text id="coop_msg_4" name="{0} изготовил(а) {2}x {1}." />
 		<text id="coop_msg_5" name="{0} продлил Co-Op." />
 	</coop_msg>
 	<dialogs>

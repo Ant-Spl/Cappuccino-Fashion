@@ -308,7 +308,7 @@
 		<text id="coop_msg_1" name="{0}がCo-Opに参加しました。" />
 		<text id="coop_msg_2" name="{0}がCo-Opから去りました。" />
 		<text id="coop_msg_3" name="{0}は{1}を{2}回作成したいです。" />
-		<text id="coop_msg_4" name="{0}は{1}を作成しました。" />
+		<text id="coop_msg_4" name="{0}は{1}を{2}回作成しました。" />
 		<text id="coop_msg_5" name="{0}はCo-Opを延長しました。" />
 	</coop_msg>
 	<dialogs>

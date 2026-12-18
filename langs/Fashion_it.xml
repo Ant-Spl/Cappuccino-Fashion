@@ -303,7 +303,7 @@ Scegline un altro!" />
 		<text id="coop_msg_1" name="{0} partecipa a questo Co-Op." />
 		<text id="coop_msg_2" name="{0} ha abbandonato questo Co-Op." />
 		<text id="coop_msg_3" name="{0} produrrà {1} {2} volte." />
-		<text id="coop_msg_4" name="{0} ha prodotto {1}." />
+		<text id="coop_msg_4" name="{0} ha prodotto {2}x {1}." />
 		<text id="coop_msg_5" name="{0} ha prolungato il Co-Op." />
 	</coop_msg>
 	<dialogs>

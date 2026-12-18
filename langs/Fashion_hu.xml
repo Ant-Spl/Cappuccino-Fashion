@@ -303,7 +303,7 @@ Még {0}x megteheted!" />
 		<text id="coop_msg_1" name="{0} belépett az együttműködésbe." />
 		<text id="coop_msg_2" name="{0} elhagyta az együttműködést." />
 		<text id="coop_msg_3" name="{0} {1}t {2}x akarja elkészíteni." />
-		<text id="coop_msg_4" name="{0} elkészítette: {1}" />
+		<text id="coop_msg_4" name="{0} elkészítette: {2}x {1}." />
 		<text id="coop_msg_5" name="{0} meghosszabbította az együttműködést." />
 	</coop_msg>
 	<dialogs>

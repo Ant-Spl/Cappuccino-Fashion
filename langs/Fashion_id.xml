@@ -310,7 +310,7 @@ Jika kamu belum punya cukup banyak kasir, pelanggan akan antri lebih lama dan ti
 		<text id="coop_msg_1" name="{0} bergabung dengan Kerja Sama ini." />
 		<text id="coop_msg_2" name="{0} meninggalkan Kerja Sama ini." />
 		<text id="coop_msg_3" name="{0} ingin memproduksi {1} {2} kali." />
-		<text id="coop_msg_4" name="{0} memproduksi {1}." />
+		<text id="coop_msg_4" name="{0} memproduksi {2}x {1}." />
 		<text id="coop_msg_5" name="{0} memperpanjang Kerja Sama." />
 	</coop_msg>
 	<dialogs>

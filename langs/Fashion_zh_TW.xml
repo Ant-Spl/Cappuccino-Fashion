@@ -303,7 +303,7 @@
 		<text id="coop_msg_1" name="{0}加入了本項共同任務" />
 		<text id="coop_msg_2" name="{0}離開了本項共同任務" />
 		<text id="coop_msg_3" name="{0}想要製作{1}{2}次" />
-		<text id="coop_msg_4" name="{0}製作了{1}" />
+		<text id="coop_msg_4" name="{0}製作了{1}，共{2}次。" />
 		<text id="coop_msg_5" name="{0}將共同任務的時間延長了" />
 	</coop_msg>
 	<dialogs>

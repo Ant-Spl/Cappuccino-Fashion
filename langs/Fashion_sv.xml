@@ -303,7 +303,7 @@ Välj en annan!" />
 		<text id="coop_msg_1" name="{0} anslöt sig till Co-Op." />
 		<text id="coop_msg_2" name="{0} lämnar Co-Op." />
 		<text id="coop_msg_3" name="{0} skulle vilja producera {1} {2} gånger." />
-		<text id="coop_msg_4" name="{0} producerade {1}." />
+		<text id="coop_msg_4" name="{0} producerade {2}x {1}." />
 		<text id="coop_msg_5" name="{0} utökade Co-Op." />
 	</coop_msg>
 	<dialogs>

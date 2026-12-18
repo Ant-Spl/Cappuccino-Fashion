@@ -304,7 +304,7 @@ Noch {0} mal möglich!" />
 		<text id="coop_msg_1" name="{0} ist diesem Co-Op beigetreten." />
 		<text id="coop_msg_2" name="{0} hat diesen Co-Op verlassen." />
 		<text id="coop_msg_3" name="{0} will {1} {2} mal produzieren." />
-		<text id="coop_msg_4" name="{0} hat {1} produziert." />
+		<text id="coop_msg_4" name="{0} hat {2}x {1} produziert." />
 		<text id="coop_msg_5" name="{0} hat den Co-Op verlängert." />
 	</coop_msg>
 	<dialogs>

@@ -310,7 +310,7 @@ Sans suffisamment de caissiers tes clients vont attendre plus longtemps et être
 		<text id="coop_msg_1" name="{0} est entré dans ce Co-Op" />
 		<text id="coop_msg_2" name="{0} a abandonné ces Co- Op" />
 		<text id="coop_msg_3" name="{0} veut produire {2} fois {1}." />
-		<text id="coop_msg_4" name="{0} a fabriqué {1}" />
+		<text id="coop_msg_4" name="{0} a fabriqué {2}x {1}." />
 		<text id="coop_msg_5" name="{0} a prolongé le Co-Op" />
 	</coop_msg>
 	<dialogs>

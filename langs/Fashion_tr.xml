@@ -309,7 +309,7 @@ Eğer yeterli kasiyerin olmazsa, müşterilerin daha fazla bekleyecek ve mutsuz 
 		<text id="coop_msg_1" name="{0} Co-Op&amp;#039;a katıldı." />
 		<text id="coop_msg_2" name="{0} Co-Op&amp;#039;u terk etti." />
 		<text id="coop_msg_3" name="{0}, {2} kez {1} üretmek istiyor." />
-		<text id="coop_msg_4" name="{0}, {1} üretti." />
+		<text id="coop_msg_4" name="{0}, {2}x {1} üretti." />
 		<text id="coop_msg_5" name="{0} Co-Op&amp;#039;u uzattı." />
 	</coop_msg>
 	<dialogs>

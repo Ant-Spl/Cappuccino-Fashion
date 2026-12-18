@@ -308,7 +308,7 @@ Ole hyvä ja kirjaudu ulos." />
 		<text id="coop_msg_1" name="{0} liittyi Yhteistyöhön." />
 		<text id="coop_msg_2" name="{0} lähti Yhteistyöstä." />
 		<text id="coop_msg_3" name="{0} haluaisi valmistaa tuotteen {1} {2} kertaa." />
-		<text id="coop_msg_4" name="{0} valmisti {1}." />
+		<text id="coop_msg_4" name="{0} valmisti tuotteen {1} {2} kertaa." />
 		<text id="coop_msg_5" name="{0} laajensi Yhteistyötä." />
 	</coop_msg>
 	<dialogs>

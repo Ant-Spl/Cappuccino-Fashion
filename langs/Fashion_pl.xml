@@ -304,7 +304,7 @@ Prosimy się wylogować." />
 		<text id="coop_msg_1" name="{0} przyłączył/ła się do tego Zadania." />
 		<text id="coop_msg_2" name="{0} opuścił/ła to Zadanie." />
 		<text id="coop_msg_3" name="{0} będzie produkował/a {1} {2} razy" />
-		<text id="coop_msg_4" name="{0} wyprodukował/ła {1}" />
+		<text id="coop_msg_4" name="{0} wyprodukował(a) {2}x {1}." />
 		<text id="coop_msg_5" name="{0} przedłużył to Zadanie." />
 	</coop_msg>
 	<dialogs>

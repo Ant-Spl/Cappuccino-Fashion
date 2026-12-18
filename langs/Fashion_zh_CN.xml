@@ -307,7 +307,7 @@
 		<text id="coop_msg_1" name="{0}加入了合作项目。" />
 		<text id="coop_msg_2" name="{0}离开了该合作项目。" />
 		<text id="coop_msg_3" name="{0}想要{1} {2}次生产。" />
-		<text id="coop_msg_4" name="{0}生产了{1}。" />
+		<text id="coop_msg_4" name="{0}生产了{1}，共{2}次。" />
 		<text id="coop_msg_5" name="{0}延长了合作项目的时间。" />
 	</coop_msg>
 	<dialogs>

@@ -304,7 +304,7 @@ Endnu {0} gange muligt!" />
 		<text id="coop_msg_1" name="{0} er tiltrådt denne Co-Op." />
 		<text id="coop_msg_2" name="{0} har forladt denne Co-Op." />
 		<text id="coop_msg_3" name="{0} vil producere {1} {2} gange." />
-		<text id="coop_msg_4" name="{0} har produceret {1}." />
+		<text id="coop_msg_4" name="{0} har produceret {2}x {1}." />
 		<text id="coop_msg_5" name="{0} har forlænget Co-Open." />
 	</coop_msg>
 	<dialogs>
