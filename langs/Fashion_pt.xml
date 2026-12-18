@@ -302,7 +302,7 @@
 		<text id="coop_msg_1" name="{0} entrou nessa cooperação." />
 		<text id="coop_msg_2" name="{0} deixou essa cooperação." />
 		<text id="coop_msg_3" name="{0} quer produzir {1} {2} vezes." />
-		<text id="coop_msg_4" name="{0} produziu {1}." />
+		<text id="coop_msg_4" name="{0} produziu {2}x {1}." />
 		<text id="coop_msg_5" name="{0} prolongou a cooperação." />
 	</coop_msg>
 	<dialogs>

@@ -309,7 +309,7 @@ Please log out."  />
 			<text id="coop_msg_1" name="{0} joined the Co-Op."  />
 			<text id="coop_msg_2" name="{0} left the Co-Op."  />
 			<text id="coop_msg_3" name="{0} would like to produce {1} {2} times."  />
-			<text id="coop_msg_4" name="{0} produced {1}."  />
+			<text id="coop_msg_4" name="{0} produced {2}x {1}."  />
 			<text id="coop_msg_5" name="{0} extended the Co-Op."  />
 		</coop_msg>
 		<dialogs>
